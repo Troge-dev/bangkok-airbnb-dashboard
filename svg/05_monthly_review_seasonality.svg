@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="Monthly Review Seasonality &amp; Complaint Rate (Jan–Dec)">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="1038" height="438" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">Monthly Review Seasonality &amp; Complaint Rate (Jan–Dec)</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Combined 2011–2026 review volume (bars) vs. negative review % (line)</text>
+<line x1="28" y1="70" x2="1012" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<line x1="85" y1="360.0" x2="950" y2="360.0" stroke="#E5E2DC" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="75" y="364.0" text-anchor="end" font-size="10.5" fill="#566568">0K</text>
+<line x1="85" y1="290.5" x2="950" y2="290.5" stroke="#E5E2DC" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="75" y="294.5" text-anchor="end" font-size="10.5" fill="#566568">15K</text>
+<line x1="85" y1="220.9" x2="950" y2="220.9" stroke="#E5E2DC" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="75" y="224.9" text-anchor="end" font-size="10.5" fill="#566568">30K</text>
+<line x1="85" y1="151.4" x2="950" y2="151.4" stroke="#E5E2DC" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="75" y="155.4" text-anchor="end" font-size="10.5" fill="#566568">45K</text>
+<text x="960" y="321.5" font-size="10.5" fill="#293638">2.0%</text>
+<text x="960" y="215.2" font-size="10.5" fill="#293638">2.5%</text>
+<text x="960" y="109.0" font-size="10.5" fill="#293638">3.0%</text>
+<rect x="100.9" y="132.7" width="40.4" height="227.3" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="121.0" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Jan</text>
+<text x="121.0" y="126.7" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">49.0K</text>
+<rect x="172.9" y="169.5" width="40.4" height="190.5" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="193.1" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Feb</text>
+<text x="193.1" y="163.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">41.1K</text>
+<rect x="245.0" y="170.7" width="40.4" height="189.3" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="265.2" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Mar</text>
+<text x="265.2" y="164.7" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">40.8K</text>
+<rect x="317.1" y="187.4" width="40.4" height="172.6" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="337.3" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Apr</text>
+<text x="337.3" y="181.4" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">37.2K</text>
+<rect x="389.2" y="200.9" width="40.4" height="159.1" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="409.4" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">May</text>
+<text x="409.4" y="194.9" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">34.3K</text>
+<rect x="461.3" y="202.0" width="40.4" height="158.0" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="481.5" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Jun</text>
+<text x="481.5" y="196.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">34.1K</text>
+<rect x="533.4" y="188.3" width="40.4" height="171.7" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="553.5" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Jul</text>
+<text x="553.5" y="182.3" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">37.0K</text>
+<rect x="605.4" y="186.4" width="40.4" height="173.6" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="625.6" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Aug</text>
+<text x="625.6" y="180.4" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">37.4K</text>
+<rect x="677.5" y="212.8" width="40.4" height="147.2" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="697.7" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Sep</text>
+<text x="697.7" y="206.8" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">31.8K</text>
+<rect x="749.6" y="222.2" width="40.4" height="137.8" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="769.8" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Oct</text>
+<text x="769.8" y="216.2" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">29.7K</text>
+<rect x="821.7" y="180.4" width="40.4" height="179.6" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="841.9" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Nov</text>
+<text x="841.9" y="174.4" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">38.7K</text>
+<rect x="893.8" y="151.5" width="40.4" height="208.5" rx="5" fill="#c2534d" fill-opacity="0.9"/>
+<text x="914.0" y="380" text-anchor="middle" font-size="11.5" font-weight="600" fill="#293638">Dec</text>
+<text x="914.0" y="145.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c2534d">45.0K</text>
+<path d="M 121.0 243.3 L 193.1 218.0 L 265.2 279.3 L 337.3 269.8 L 409.4 260.8 L 481.5 287.8 L 553.5 256.0 L 625.6 227.1 L 697.7 297.5 L 769.8 280.8 L 841.9 262.0 L 914.0 188.8" fill="none" stroke="#293638" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="121.0" cy="243.3" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="193.1" cy="218.0" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="265.2" cy="279.3" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="337.3" cy="269.8" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="409.4" cy="260.8" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="481.5" cy="287.8" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="553.5" cy="256.0" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="625.6" cy="227.1" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="697.7" cy="297.5" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="769.8" cy="280.8" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="841.9" cy="262.0" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<circle cx="914.0" cy="188.8" r="5" fill="#f6c44e" stroke="#293638" stroke-width="2"/>
+<rect x="730" y="30" width="12" height="12" rx="3" fill="#c2534d"/>
+<text x="748" y="40" font-size="11" font-weight="600" fill="#293638">Guest Reviews</text>
+<line x1="850" y1="36" x2="870" y2="36" stroke="#293638" stroke-width="2.5"/>
+<circle cx="860" cy="36" r="4" fill="#f6c44e" stroke="#293638" stroke-width="1.5"/>
+<text x="876" y="40" font-size="11" font-weight="600" fill="#293638">Complaint % (Right Axis)</text>
+</svg>

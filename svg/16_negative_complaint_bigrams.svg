@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" role="img" aria-label="Most Common Complaint Phrases in Negative Reviews">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="858" height="498" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">Most Common Complaint Phrases in Negative Reviews</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Top 12 two-word phrases across 10,506 reviews flagged negative by VADER</text>
+<line x1="28" y1="70" x2="832" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<text x="163" y="111" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not stay&quot;</text>
+<rect x="175" y="95" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="95" width="243.4" height="23" rx="5" fill="#293638"/>
+<text x="428.4" y="111" font-size="11.5" font-weight="700" fill="#293638">311 mentions</text>
+<text x="163" y="143" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not working&quot;</text>
+<rect x="175" y="127" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="127" width="259.9" height="23" rx="5" fill="#293638"/>
+<text x="444.9" y="143" font-size="11.5" font-weight="700" fill="#293638">332 mentions</text>
+<text x="163" y="175" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;place stay&quot;</text>
+<rect x="175" y="159" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="159" width="259.9" height="23" rx="5" fill="#293638"/>
+<text x="444.9" y="175" font-size="11.5" font-weight="700" fill="#293638">332 mentions</text>
+<text x="163" y="207" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not even&quot;</text>
+<rect x="175" y="191" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="191" width="272.4" height="23" rx="5" fill="#293638"/>
+<text x="457.4" y="207" font-size="11.5" font-weight="700" fill="#293638">348 mentions</text>
+<text x="163" y="239" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;hot water&quot;</text>
+<rect x="175" y="223" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="223" width="288.1" height="23" rx="5" fill="#293638"/>
+<text x="473.1" y="239" font-size="11.5" font-weight="700" fill="#293638">368 mentions</text>
+<text x="163" y="271" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;place not&quot;</text>
+<rect x="175" y="255" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="255" width="303.7" height="23" rx="5" fill="#293638"/>
+<text x="488.7" y="271" font-size="11.5" font-weight="700" fill="#293638">388 mentions</text>
+<text x="163" y="303" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not work&quot;</text>
+<rect x="175" y="287" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="287" width="312.3" height="23" rx="5" fill="#293638"/>
+<text x="497.3" y="303" font-size="11.5" font-weight="700" fill="#293638">399 mentions</text>
+<text x="163" y="335" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not good&quot;</text>
+<rect x="175" y="319" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="319" width="342.8" height="23" rx="5" fill="#293638"/>
+<text x="527.8" y="335" font-size="11.5" font-weight="700" fill="#293638">438 mentions</text>
+<text x="163" y="367" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;room not&quot;</text>
+<rect x="175" y="351" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="351" width="367.1" height="23" rx="5" fill="#c2534d"/>
+<text x="552.1" y="367" font-size="11.5" font-weight="700" fill="#293638">469 mentions</text>
+<text x="163" y="399" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;host not&quot;</text>
+<rect x="175" y="383" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="383" width="367.9" height="23" rx="5" fill="#c2534d"/>
+<text x="552.9" y="399" font-size="11.5" font-weight="700" fill="#293638">470 mentions</text>
+<text x="163" y="431" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not clean&quot;</text>
+<rect x="175" y="415" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="415" width="425.0" height="23" rx="5" fill="#c2534d"/>
+<text x="610.0" y="431" font-size="11.5" font-weight="700" fill="#293638">543 mentions</text>
+<text x="163" y="463" text-anchor="end" font-size="12" font-weight="600" fill="#293638">&quot;not recommend&quot;</text>
+<rect x="175" y="447" width="550" height="23" rx="5" fill="#FAF9F6"/>
+<rect x="175" y="447" width="478.3" height="23" rx="5" fill="#c2534d"/>
+<text x="663.3" y="463" font-size="11.5" font-weight="700" fill="#293638">611 mentions</text>
+</svg>

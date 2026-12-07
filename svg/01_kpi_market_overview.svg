@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Bangkok Airbnb Market Headline KPIs">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="238" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">Bangkok Airbnb Market Headline KPIs</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Inside Airbnb Bangkok Snapshot (2026-09-22) | Verified Phase 2 &amp; Phase 4 Anchors</text>
+<line x1="28" y1="70" x2="1172" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<rect x="28" y="86" width="272" height="130" rx="12" fill="#FAF9F6" stroke="#E5E2DC" stroke-width="1"/>
+<rect x="28" y="86" width="272" height="5" rx="3" fill="#c2534d"/>
+<text x="46" y="116" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#566568">ACTIVE LISTINGS</text>
+<text x="46" y="164" font-size="32" font-weight="800" fill="#293638">23,038</text>
+<text x="46" y="194" font-size="11" font-weight="400" fill="#7A888B">Nightly quote sample (of 30,922 total)</text>
+<rect x="318" y="86" width="272" height="130" rx="12" fill="#FAF9F6" stroke="#E5E2DC" stroke-width="1"/>
+<rect x="318" y="86" width="272" height="5" rx="3" fill="#f6c44e"/>
+<text x="336" y="116" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#566568">TYPICAL NIGHTLY RATE</text>
+<text x="336" y="164" font-size="32" font-weight="800" fill="#293638">&#3647;1,750</text>
+<text x="336" y="194" font-size="11" font-weight="400" fill="#7A888B">Median asking price per night</text>
+<rect x="608" y="86" width="272" height="130" rx="12" fill="#FAF9F6" stroke="#E5E2DC" stroke-width="1"/>
+<rect x="608" y="86" width="272" height="5" rx="3" fill="#293638"/>
+<text x="626" y="116" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#566568">ENGLISH REVIEWS SCORED</text>
+<text x="626" y="164" font-size="32" font-weight="800" fill="#293638">456,247</text>
+<text x="626" y="194" font-size="11" font-weight="400" fill="#7A888B">Accepted reviews scored via VADER</text>
+<rect x="898" y="86" width="272" height="130" rx="12" fill="#FAF9F6" stroke="#E5E2DC" stroke-width="1"/>
+<rect x="898" y="86" width="272" height="5" rx="3" fill="#3B7A75"/>
+<text x="916" y="116" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#566568">POSITIVE SHARE</text>
+<text x="916" y="164" font-size="32" font-weight="800" fill="#293638">96.1%</text>
+<text x="916" y="194" font-size="11" font-weight="400" fill="#7A888B">Provisional lexicon share (2011–2026)</text>
+</svg>

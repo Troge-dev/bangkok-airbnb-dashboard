@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" role="img" aria-label="How Characteristics Shift Asking Price (%)">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="858" height="518" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">How Characteristics Shift Asking Price (%)</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Adjusted linear model associations (exp(beta) - 1, holding other features constant)</text>
+<line x1="28" y1="70" x2="832" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<line x1="470" y1="86" x2="470" y2="496" stroke="#293638" stroke-width="1.5"/>
+<text x="235" y="110" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Elevator (yes vs no)</text>
+<rect x="455.7" y="94" width="14.3" height="24" rx="4" fill="#c2534d"/>
+<text x="447.7" y="110" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-2.6%</text>
+<text x="235" y="144" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">beds</text>
+<rect x="452.5" y="128" width="17.5" height="24" rx="4" fill="#c2534d"/>
+<text x="444.5" y="144" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-3.2%</text>
+<text x="235" y="178" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Distance to Center (+1 km)</text>
+<rect x="452.0" y="162" width="18.0" height="24" rx="4" fill="#c2534d"/>
+<text x="444.0" y="178" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-3.3%</text>
+<text x="235" y="212" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Bedrooms (+1 bedroom)</text>
+<rect x="470.0" y="196" width="27.1" height="24" rx="4" fill="#3B7A75"/>
+<text x="505.1" y="212" font-size="11.5" font-weight="700" fill="#3B7A75">+5.0%</text>
+<text x="235" y="246" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Free Parking (yes vs no)</text>
+<rect x="470.0" y="230" width="32.8" height="24" rx="4" fill="#3B7A75"/>
+<text x="510.8" y="246" font-size="11.5" font-weight="700" fill="#3B7A75">+6.1%</text>
+<text x="235" y="280" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">24h Security (yes vs no)</text>
+<rect x="434.0" y="264" width="36.0" height="24" rx="4" fill="#c2534d"/>
+<text x="426.0" y="280" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-6.7%</text>
+<text x="235" y="314" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Washer (yes vs no)</text>
+<rect x="411.3" y="298" width="58.7" height="24" rx="4" fill="#c2534d"/>
+<text x="403.3" y="314" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-10.9%</text>
+<text x="235" y="348" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Minimum Nights (per doubling)</text>
+<rect x="411.1" y="332" width="58.9" height="24" rx="4" fill="#c2534d"/>
+<text x="403.1" y="348" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-10.9%</text>
+<text x="235" y="382" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Shared Bathroom (yes vs no)</text>
+<rect x="391.6" y="366" width="78.4" height="24" rx="4" fill="#c2534d"/>
+<text x="383.6" y="382" text-anchor="end" font-size="11.5" font-weight="700" fill="#c2534d">-14.5%</text>
+<text x="235" y="416" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Guest Capacity (+1 guest)</text>
+<rect x="470.0" y="400" width="83.2" height="24" rx="4" fill="#3B7A75"/>
+<text x="561.2" y="416" font-size="11.5" font-weight="700" fill="#3B7A75">+15.4%</text>
+<text x="235" y="450" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Kitchen (yes vs no)</text>
+<rect x="470.0" y="434" width="83.4" height="24" rx="4" fill="#3B7A75"/>
+<text x="561.4" y="450" font-size="11.5" font-weight="700" fill="#3B7A75">+15.4%</text>
+<text x="235" y="484" text-anchor="end" font-size="11.5" font-weight="600" fill="#293638">Swimming Pool (yes vs no)</text>
+<rect x="470.0" y="468" width="251.8" height="24" rx="4" fill="#3B7A75"/>
+<text x="729.8" y="484" font-size="11.5" font-weight="700" fill="#3B7A75">+46.6%</text>
+</svg>

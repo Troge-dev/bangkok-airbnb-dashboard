@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" aria-label="Top 10 Busiest Districts — Typical Nightly Rate">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="818" height="498" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">Top 10 Busiest Districts — Typical Nightly Rate</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Sorted by median asking price (THB); includes districts with highest listing supply</text>
+<line x1="28" y1="70" x2="792" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<text x="163" y="113" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Bang Kapi</text>
+<rect x="175" y="95" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="95" width="203.6" height="26" rx="6" fill="#293638"/>
+<text x="388.6" y="113" font-size="11.5" font-weight="700" fill="#293638">&#3647;1,120 <tspan font-weight="400" fill="#566568">(538 listings)</tspan></text>
+<text x="163" y="151" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Phra Nakhon</text>
+<rect x="175" y="133" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="133" width="228.9" height="26" rx="6" fill="#293638"/>
+<text x="413.9" y="151" font-size="11.5" font-weight="700" fill="#293638">&#3647;1,259 <tspan font-weight="400" fill="#566568">(1,108 listings)</tspan></text>
+<text x="163" y="189" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Chatu Chak</text>
+<rect x="175" y="171" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="171" width="247.3" height="26" rx="6" fill="#293638"/>
+<text x="432.3" y="189" font-size="11.5" font-weight="700" fill="#293638">&#3647;1,360 <tspan font-weight="400" fill="#566568">(653 listings)</tspan></text>
+<text x="163" y="227" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Sathon</text>
+<rect x="175" y="209" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="209" width="266.1" height="26" rx="6" fill="#293638"/>
+<text x="451.1" y="227" font-size="11.5" font-weight="700" fill="#293638">&#3647;1,464 <tspan font-weight="400" fill="#566568">(1,024 listings)</tspan></text>
+<text x="163" y="265" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Phra Khanong</text>
+<rect x="175" y="247" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="247" width="315.2" height="26" rx="6" fill="#293638"/>
+<text x="500.2" y="265" font-size="11.5" font-weight="700" fill="#293638">&#3647;1,733 <tspan font-weight="400" fill="#566568">(817 listings)</tspan></text>
+<text x="163" y="303" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Huai Khwang</text>
+<rect x="175" y="285" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="285" width="322.2" height="26" rx="6" fill="#293638"/>
+<text x="507.2" y="303" font-size="11.5" font-weight="700" fill="#293638">&#3647;1,772 <tspan font-weight="400" fill="#566568">(3,202 listings)</tspan></text>
+<text x="163" y="341" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Ratchathewi</text>
+<rect x="175" y="323" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="323" width="369.5" height="26" rx="6" fill="#c2534d"/>
+<text x="554.5" y="341" font-size="11.5" font-weight="700" fill="#293638">&#3647;2,032 <tspan font-weight="400" fill="#566568">(1,115 listings)</tspan></text>
+<text x="163" y="379" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Khlong Toei</text>
+<rect x="175" y="361" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="361" width="374.5" height="26" rx="6" fill="#c2534d"/>
+<text x="559.5" y="379" font-size="11.5" font-weight="700" fill="#293638">&#3647;2,060 <tspan font-weight="400" fill="#566568">(2,846 listings)</tspan></text>
+<text x="163" y="417" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Bang Rak</text>
+<rect x="175" y="399" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="399" width="390.0" height="26" rx="6" fill="#c2534d"/>
+<text x="575.0" y="417" font-size="11.5" font-weight="700" fill="#293638">&#3647;2,145 <tspan font-weight="400" fill="#566568">(886 listings)</tspan></text>
+<text x="163" y="455" text-anchor="end" font-size="12" font-weight="600" fill="#293638">Vadhana</text>
+<rect x="175" y="437" width="480" height="26" rx="6" fill="#FAF9F6"/>
+<rect x="175" y="437" width="436.4" height="26" rx="6" fill="#c2534d"/>
+<text x="621.4" y="455" font-size="11.5" font-weight="700" fill="#293638">&#3647;2,400 <tspan font-weight="400" fill="#566568">(3,369 listings)</tspan></text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Top 15 Words Most Linked to Negative Reviews">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="858" height="558" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">Top 15 Words Most Linked to Negative Reviews</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Smoothed log-odds comparing share in negative vs. positive English reviews (min 20 mentions)</text>
+<line x1="28" y1="70" x2="832" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<text x="148" y="107" text-anchor="end" font-size="12" font-weight="600" fill="#293638">prison</text>
+<rect x="160" y="92" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="92" width="395.7" height="22" rx="5" fill="#293638"/>
+<text x="565.7" y="107" font-size="11" font-weight="700" fill="#293638">3.81 <tspan font-weight="400" fill="#566568">(27 neg / 15 pos)</tspan></text>
+<text x="148" y="137" text-anchor="end" font-size="12" font-weight="600" fill="#293638">violation</text>
+<rect x="160" y="122" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="122" width="405.0" height="22" rx="5" fill="#293638"/>
+<text x="575.0" y="137" font-size="11" font-weight="700" fill="#293638">3.90 <tspan font-weight="400" fill="#566568">(20 neg / 10 pos)</tspan></text>
+<text x="148" y="167" text-anchor="end" font-size="12" font-weight="600" fill="#293638">infest</text>
+<rect x="160" y="152" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="152" width="410.2" height="22" rx="5" fill="#293638"/>
+<text x="580.2" y="167" font-size="11" font-weight="700" fill="#293638">3.95 <tspan font-weight="400" fill="#566568">(56 neg / 27 pos)</tspan></text>
+<text x="148" y="197" text-anchor="end" font-size="12" font-weight="600" fill="#293638">angry</text>
+<rect x="160" y="182" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="182" width="412.3" height="22" rx="5" fill="#293638"/>
+<text x="582.3" y="197" font-size="11" font-weight="700" fill="#293638">3.97 <tspan font-weight="400" fill="#566568">(34 neg / 16 pos)</tspan></text>
+<text x="148" y="227" text-anchor="end" font-size="12" font-weight="600" fill="#293638">threaten</text>
+<rect x="160" y="212" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="212" width="412.3" height="22" rx="5" fill="#293638"/>
+<text x="582.3" y="227" font-size="11" font-weight="700" fill="#293638">3.97 <tspan font-weight="400" fill="#566568">(80 neg / 38 pos)</tspan></text>
+<text x="148" y="257" text-anchor="end" font-size="12" font-weight="600" fill="#293638">threat</text>
+<rect x="160" y="242" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="242" width="432.0" height="22" rx="5" fill="#293638"/>
+<text x="602.0" y="257" font-size="11" font-weight="700" fill="#293638">4.16 <tspan font-weight="400" fill="#566568">(21 neg / 8 pos)</tspan></text>
+<text x="148" y="287" text-anchor="end" font-size="12" font-weight="600" fill="#293638">accused</text>
+<rect x="160" y="272" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="272" width="434.1" height="22" rx="5" fill="#293638"/>
+<text x="604.1" y="287" font-size="11" font-weight="700" fill="#293638">4.18 <tspan font-weight="400" fill="#566568">(37 neg / 14 pos)</tspan></text>
+<text x="148" y="317" text-anchor="end" font-size="12" font-weight="600" fill="#293638">lied</text>
+<rect x="160" y="302" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="302" width="434.1" height="22" rx="5" fill="#293638"/>
+<text x="604.1" y="317" font-size="11" font-weight="700" fill="#293638">4.18 <tspan font-weight="400" fill="#566568">(29 neg / 11 pos)</tspan></text>
+<text x="148" y="347" text-anchor="end" font-size="12" font-weight="600" fill="#293638">worst</text>
+<rect x="160" y="332" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="332" width="444.5" height="22" rx="5" fill="#c2534d"/>
+<text x="614.5" y="347" font-size="11" font-weight="700" fill="#293638">4.28 <tspan font-weight="400" fill="#566568">(549 neg / 193 pos)</tspan></text>
+<text x="148" y="377" text-anchor="end" font-size="12" font-weight="600" fill="#293638">disgust</text>
+<rect x="160" y="362" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="362" width="448.6" height="22" rx="5" fill="#c2534d"/>
+<text x="618.6" y="377" font-size="11" font-weight="700" fill="#293638">4.32 <tspan font-weight="400" fill="#566568">(170 neg / 57 pos)</tspan></text>
+<text x="148" y="407" text-anchor="end" font-size="12" font-weight="600" fill="#293638">unacceptable</text>
+<rect x="160" y="392" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="392" width="449.7" height="22" rx="5" fill="#c2534d"/>
+<text x="619.7" y="407" font-size="11" font-weight="700" fill="#293638">4.33 <tspan font-weight="400" fill="#566568">(145 neg / 48 pos)</tspan></text>
+<text x="148" y="437" text-anchor="end" font-size="12" font-weight="600" fill="#293638">dismissive</text>
+<rect x="160" y="422" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="422" width="460.0" height="22" rx="5" fill="#c2534d"/>
+<text x="630.0" y="437" font-size="11" font-weight="700" fill="#293638">4.43 <tspan font-weight="400" fill="#566568">(21 neg / 6 pos)</tspan></text>
+<text x="148" y="467" text-anchor="end" font-size="12" font-weight="600" fill="#293638">unprofessional</text>
+<rect x="160" y="452" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="452" width="472.5" height="22" rx="5" fill="#c2534d"/>
+<text x="642.5" y="467" font-size="11" font-weight="700" fill="#293638">4.55 <tspan font-weight="400" fill="#566568">(91 neg / 24 pos)</tspan></text>
+<text x="148" y="497" text-anchor="end" font-size="12" font-weight="600" fill="#293638">dishonest</text>
+<rect x="160" y="482" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="482" width="478.7" height="22" rx="5" fill="#c2534d"/>
+<text x="648.7" y="497" font-size="11" font-weight="700" fill="#293638">4.61 <tspan font-weight="400" fill="#566568">(37 neg / 9 pos)</tspan></text>
+<text x="148" y="527" text-anchor="end" font-size="12" font-weight="600" fill="#293638">irresponsible</text>
+<rect x="160" y="512" width="540" height="22" rx="5" fill="#FAF9F6"/>
+<rect x="160" y="512" width="481.8" height="22" rx="5" fill="#c2534d"/>
+<text x="651.8" y="527" font-size="11" font-weight="700" fill="#293638">4.64 <tspan font-weight="400" fill="#566568">(26 neg / 6 pos)</tspan></text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="Listings by Observed Price Range (THB)">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: Poppins, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</defs>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#FFFFFF" stroke="#E5E2DC" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#293638">Listings by Observed Price Range (THB)</text>
+<text x="28" y="58" font-size="11.5" font-weight="400" fill="#566568">Distribution across 7 asking-price tiers (n = 23,038 nightly listings)</text>
+<line x1="28" y1="70" x2="792" y2="70" stroke="#E5E2DC" stroke-width="1"/>
+
+<text x="143" y="119" text-anchor="end" font-size="12" font-weight="600" fill="#293638">up to 500</text>
+<rect x="155" y="98" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="98" width="47.0" height="32" rx="6" fill="#293638"/>
+<text x="212.0" y="119" font-size="11.5" font-weight="700" fill="#293638">762 <tspan font-weight="400" fill="#566568">(3.3%)</tspan></text>
+<text x="143" y="164" text-anchor="end" font-size="12" font-weight="600" fill="#293638">500-1,000</text>
+<rect x="155" y="143" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="143" width="223.9" height="32" rx="6" fill="#293638"/>
+<text x="388.9" y="164" font-size="11.5" font-weight="700" fill="#293638">3,633 <tspan font-weight="400" fill="#566568">(15.8%)</tspan></text>
+<text x="143" y="209" text-anchor="end" font-size="12" font-weight="600" fill="#293638">1,000-1,500</text>
+<rect x="155" y="188" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="188" width="301.7" height="32" rx="6" fill="#f6c44e"/>
+<text x="466.7" y="209" font-size="11.5" font-weight="700" fill="#293638">4,895 <tspan font-weight="400" fill="#566568">(21.2%)</tspan></text>
+<text x="143" y="254" text-anchor="end" font-size="12" font-weight="600" fill="#293638">1,500-2,500</text>
+<rect x="155" y="233" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="233" width="430.4" height="32" rx="6" fill="#c2534d"/>
+<text x="595.4" y="254" font-size="11.5" font-weight="700" fill="#293638">6,983 <tspan font-weight="400" fill="#566568">(30.3%)</tspan></text>
+<text x="143" y="299" text-anchor="end" font-size="12" font-weight="600" fill="#293638">2,500-5,000</text>
+<rect x="155" y="278" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="278" width="283.6" height="32" rx="6" fill="#f6c44e"/>
+<text x="448.6" y="299" font-size="11.5" font-weight="700" fill="#293638">4,601 <tspan font-weight="400" fill="#566568">(20.0%)</tspan></text>
+<text x="143" y="344" text-anchor="end" font-size="12" font-weight="600" fill="#293638">5,000-10,000</text>
+<rect x="155" y="323" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="323" width="94.6" height="32" rx="6" fill="#293638"/>
+<text x="259.6" y="344" font-size="11.5" font-weight="700" fill="#293638">1,535 <tspan font-weight="400" fill="#566568">(6.7%)</tspan></text>
+<text x="143" y="389" text-anchor="end" font-size="12" font-weight="600" fill="#293638">over 10,000</text>
+<rect x="155" y="368" width="495" height="32" rx="6" fill="#FAF9F6"/>
+<rect x="155" y="368" width="38.8" height="32" rx="6" fill="#293638"/>
+<text x="203.8" y="389" font-size="11.5" font-weight="700" fill="#293638">629 <tspan font-weight="400" fill="#566568">(2.7%)</tspan></text>
+</svg>
