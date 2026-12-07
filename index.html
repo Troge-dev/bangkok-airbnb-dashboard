@@ -52,10 +52,40 @@ html, body {
   min-block-size: 100dvh;
   inline-size: 100%;
   font-family: var(--ff);
-  background: var(--bg-app);
+  background: radial-gradient(circle at 20% 10%, #EBE8E0 0%, #D9D5CC 100%);
   color: var(--text-main);
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
+}
+
+body {
+  padding: 10px 14px;
+}
+
+.dashboard-frame {
+  background: var(--bg-app);
+  border: 1.5px solid rgba(41, 54, 56, 0.24);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(41, 54, 56, 0.18), 0 2px 8px rgba(41, 54, 56, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  inline-size: 100%;
+  max-inline-size: 1520px;
+  margin-inline: auto;
+}
+
+.chart-box {
+  min-inline-size: 0;
+  min-block-size: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.chart-box > svg {
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: 100%;
 }
 
 svg { display: block; max-inline-size: 100%; }
@@ -741,7 +771,7 @@ dialog#svg-dialog::backdrop {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 1180px) {
+@media (max-width: 1023px) {
   .overview-grid {
     grid-template-columns: minmax(260px, 310px) minmax(0, 1fr);
   }
@@ -752,15 +782,257 @@ dialog#svg-dialog::backdrop {
   }
 }
 @media (max-width: 820px) {
+  body { padding: 6px; }
   .overview-grid, .grid-2x2 {
     grid-template-columns: minmax(0, 1fr);
   }
   .filter-group { margin-inline-start: 0; }
 }
+
+/* Desktop Viewport-Locked Framed Box (Zero Vertical Scroll) */
+@media (min-width: 1024px) and (min-height: 580px) {
+  html, body {
+    block-size: 100dvh;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+  }
+  .dashboard-frame {
+    block-size: 100%;
+    max-block-size: 980px;
+  }
+  .topbar {
+    position: static;
+    flex: none;
+    border-block-end-width: 2.5px;
+  }
+  .topbar-inner {
+    max-inline-size: none;
+    padding-inline: 1rem;
+    padding-block: 0.35rem 0;
+    gap: 0.75rem 1rem;
+  }
+  .brand {
+    padding-block-end: 0.35rem;
+    gap: 0.55rem;
+  }
+  .brand-mark {
+    inline-size: 30px;
+    block-size: 30px;
+    border-radius: 8px;
+  }
+  .brand-title {
+    font-size: 0.92rem;
+    line-height: 1.15;
+  }
+  .brand-sub { font-size: 0.66rem; }
+  [role="tab"] {
+    font-size: 0.78rem;
+    padding-inline: 0.8rem;
+    padding-block: 0.42rem 0.58rem;
+  }
+  .btn-assets {
+    margin-block-end: 0.3rem;
+    padding: 0.28rem 0.65rem;
+    font-size: 0.7rem;
+  }
+  .main-shell {
+    flex: 1 1 0;
+    min-block-size: 0;
+    max-inline-size: none;
+    margin: 0;
+    padding: 0.55rem 0.75rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  [role="tabpanel"]:not([hidden]) {
+    flex: 1 1 0;
+    min-block-size: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .panel-body {
+    flex: 1 1 0;
+    min-block-size: 0;
+    gap: 0.55rem;
+    overflow: hidden;
+  }
+  .toolbar {
+    flex: none;
+    padding: 0.36rem 0.7rem;
+    gap: 0.45rem 0.7rem;
+  }
+  .seg-btn {
+    font-size: 0.72rem;
+    padding: 0.28rem 0.65rem;
+  }
+  .filter-field label { font-size: 0.65rem; }
+  .filter-field select {
+    font-size: 0.72rem;
+    padding: 0.24rem 0.5rem;
+  }
+  .btn-reset {
+    font-size: 0.68rem;
+    padding: 0.26rem 0.55rem;
+  }
+  .overview-grid {
+    flex: 1 1 0;
+    min-block-size: 0;
+    grid-template-columns: minmax(235px, 280px) minmax(0, 1fr) minmax(240px, 285px);
+    gap: 0.55rem;
+    align-items: stretch;
+  }
+  .col-stack {
+    block-size: 100%;
+    min-block-size: 0;
+    gap: 0.55rem;
+  }
+  .card {
+    padding: 0.52rem 0.7rem;
+    display: flex;
+    flex-direction: column;
+    min-block-size: 0;
+    overflow: hidden;
+  }
+  .card-head {
+    flex: none;
+    margin-block-end: 0.3rem;
+  }
+  .card-title { font-size: 0.78rem; }
+  .card-hint { font-size: 0.64rem; }
+  .kpi-2x2 {
+    flex: none;
+    gap: 0.4rem;
+  }
+  .kpi-row {
+    flex: none;
+    gap: 0.55rem;
+  }
+  .kpi-box {
+    padding: 0.4rem 0.58rem;
+    border-block-start-width: 3px;
+  }
+  .kpi-label {
+    font-size: 0.6rem;
+    margin-block-end: 0.08rem;
+  }
+  .kpi-val { font-size: 1.12rem; }
+  .kpi-sub {
+    font-size: 0.59rem;
+    margin-block-start: 0.06rem;
+  }
+  .card-donut { flex: 0.85 1 0; }
+  .card-top10 { flex: 1.35 1 0; }
+  .card-map { flex: 1.75 1 0; }
+  .card-monthly { flex: 0.85 1 0; }
+  .card-snapshot { flex: 0 0 auto; }
+  .card-bands { flex: 1 1 0; }
+  .map-stage {
+    flex: 1 1 0;
+    min-block-size: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .map-svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+  .legend-bar {
+    flex: none;
+    margin-block-start: 0.3rem;
+    font-size: 0.65rem;
+  }
+  .chart-box {
+    flex: 1 1 0;
+    min-block-size: 0;
+    min-inline-size: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .chart-box > svg {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+  .snapshot-head {
+    padding-block-end: 0.3rem;
+    margin-block-end: 0.38rem;
+  }
+  .snapshot-name { font-size: 0.88rem; }
+  .badge {
+    font-size: 0.6rem;
+    padding: 0.12rem 0.42rem;
+  }
+  .snap-grid {
+    gap: 0.32rem;
+    margin-block-end: 0.38rem;
+  }
+  .snap-cell { padding: 0.26rem 0.42rem; }
+  .snap-k { font-size: 0.57rem; }
+  .snap-v {
+    font-size: 0.8rem;
+    margin-block-start: 0.03rem;
+  }
+  .amenity-bars { gap: 0.24rem; }
+  .amen-row {
+    grid-template-columns: 78px 1fr 38px;
+    font-size: 0.67rem;
+    gap: 0.35rem;
+  }
+  .amen-track { block-size: 6px; }
+  .page-banner {
+    flex: none;
+    padding: 0.42rem 0.8rem;
+    border-inline-start-width: 4px;
+  }
+  .page-banner h2 { font-size: 0.88rem; }
+  .page-banner p { font-size: 0.68rem; }
+  .callout-pill {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.5rem;
+  }
+  .grid-2x2 {
+    flex: 1 1 0;
+    min-block-size: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .table-wrapper {
+    flex: 1 1 0;
+    min-block-size: 0;
+    max-block-size: none;
+    overflow: auto;
+  }
+  .data-table { font-size: 0.72rem; }
+  .data-table thead th {
+    padding: 0.32rem 0.55rem;
+    font-size: 0.64rem;
+  }
+  .data-table tbody th,
+  .data-table tbody td {
+    padding: 0.28rem 0.55rem;
+  }
+  .footer-note {
+    flex: none;
+    padding: 0.34rem 0.72rem;
+    font-size: 0.65rem;
+    line-height: 1.32;
+  }
+}
 </style>
 </head>
 <body>
 
+<div class="dashboard-frame">
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand">
@@ -849,26 +1121,30 @@ dialog#svg-dialog::backdrop {
             </div>
           </div>
 
-          <div class="card">
+          <div class="card card-donut">
             <div class="card-head">
               <h2 class="card-title">Listings by Room Type</h2>
               <span class="card-hint">Click slice to filter</span>
             </div>
-            <svg id="chart-donut" viewBox="0 0 310 155" width="310" height="155" aria-label="Room type mix donut chart"></svg>
+            <div class="chart-box">
+              <svg id="chart-donut" viewBox="0 0 310 155" width="310" height="155" aria-label="Room type mix donut chart"></svg>
+            </div>
           </div>
 
-          <div class="card">
+          <div class="card card-top10">
             <div class="card-head">
               <h2 class="card-title" id="top10-title">Top 10 Busiest Districts</h2>
               <span class="card-hint">Click bar to inspect</span>
             </div>
-            <svg id="chart-top10" viewBox="0 0 300 285" width="300" height="285" aria-label="Top 10 districts bar chart"></svg>
+            <div class="chart-box">
+              <svg id="chart-top10" viewBox="0 0 300 285" width="300" height="285" aria-label="Top 10 districts bar chart"></svg>
+            </div>
           </div>
         </div>
 
         <!-- Center Stage: Map + Jan-Dec Seasonality -->
         <div class="col-stack">
-          <div class="card">
+          <div class="card card-map">
             <div class="card-head">
               <h2 class="card-title" id="map-title">Bangkok District Map &mdash; Typical Nightly Rate (THB)</h2>
               <span class="card-hint">Click any district to inspect</span>
@@ -899,18 +1175,20 @@ dialog#svg-dialog::backdrop {
             </div>
           </div>
 
-          <div class="card">
+          <div class="card card-monthly">
             <div class="card-head">
               <h2 class="card-title">Monthly Reviews &amp; Complaint Rate (Jan&ndash;Dec)</h2>
               <span class="card-hint" id="month-hint">Click a month bar to filter</span>
             </div>
-            <svg id="chart-monthly" viewBox="0 0 740 195" width="740" height="195" aria-label="Monthly review seasonality combo chart"></svg>
+            <div class="chart-box">
+              <svg id="chart-monthly" viewBox="0 0 740 195" width="740" height="195" aria-label="Monthly review seasonality combo chart"></svg>
+            </div>
           </div>
         </div>
 
         <!-- Right Sidebar: District Snapshot + Price Range -->
         <div class="col-stack col-right">
-          <div class="card">
+          <div class="card card-snapshot">
             <div class="snapshot-head">
               <div>
                 <div class="kpi-label" style="margin:0;">District Snapshot</div>
@@ -948,12 +1226,14 @@ dialog#svg-dialog::backdrop {
             </div>
           </div>
 
-          <div class="card">
+          <div class="card card-bands">
             <div class="card-head">
               <h2 class="card-title">Listings by Price Range (THB)</h2>
               <span class="card-hint">Nightly sample</span>
             </div>
-            <svg id="chart-bands" viewBox="0 0 300 225" width="300" height="225" aria-label="Listings by price range chart"></svg>
+            <div class="chart-box">
+              <svg id="chart-bands" viewBox="0 0 300 225" width="300" height="225" aria-label="Listings by price range chart"></svg>
+            </div>
           </div>
         </div>
 
@@ -1007,7 +1287,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">Prediction Error by Model (Lower is Better)</h2>
             <span class="card-hint">Dashed = &#3647;1,200 target</span>
           </div>
-          <svg id="chart-models" viewBox="0 0 640 245" width="640" height="245" aria-label="Model comparison MAE chart"></svg>
+          <div class="chart-box">
+            <svg id="chart-models" viewBox="0 0 640 245" width="640" height="245" aria-label="Model comparison MAE chart"></svg>
+          </div>
         </div>
 
         <div class="card">
@@ -1015,7 +1297,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">Prediction Error by Price Tier (Log Scale, THB)</h2>
             <span class="card-hint">1,500&ndash;2,500 mid-band: guess closer</span>
           </div>
-          <svg id="chart-band-err" viewBox="0 0 640 245" width="640" height="245" aria-label="Error by price tier chart"></svg>
+          <div class="chart-box">
+            <svg id="chart-band-err" viewBox="0 0 640 245" width="640" height="245" aria-label="Error by price tier chart"></svg>
+          </div>
         </div>
 
         <div class="card">
@@ -1023,7 +1307,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">Top 10 Factors Driving Price (Random Forest)</h2>
             <span class="card-hint">Drop in log-price R&sup2; (&plusmn; SD)</span>
           </div>
-          <svg id="chart-rf-imp" viewBox="0 0 640 295" width="640" height="295" aria-label="Random Forest feature importance chart"></svg>
+          <div class="chart-box">
+            <svg id="chart-rf-imp" viewBox="0 0 640 295" width="640" height="295" aria-label="Random Forest feature importance chart"></svg>
+          </div>
         </div>
 
         <div class="card">
@@ -1031,7 +1317,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">How Features Shift Asking Price (%)</h2>
             <span class="card-hint">Adjusted linear associations</span>
           </div>
-          <svg id="chart-lin-assoc" viewBox="0 0 640 295" width="640" height="295" aria-label="Linear price shift diverging bar chart"></svg>
+          <div class="chart-box">
+            <svg id="chart-lin-assoc" viewBox="0 0 640 295" width="640" height="295" aria-label="Linear price shift diverging bar chart"></svg>
+          </div>
         </div>
       </div>
 
@@ -1079,7 +1367,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">Complaint &amp; Neutral Trend (2014&ndash;2026, Zoomed 0&ndash;5%)</h2>
             <span class="card-hint">Peak complaints in 2021 (2.85%)</span>
           </div>
-          <svg id="chart-sent-trend" viewBox="0 0 640 250" width="640" height="250" aria-label="Zoomed sentiment trend line chart"></svg>
+          <div class="chart-box">
+            <svg id="chart-sent-trend" viewBox="0 0 640 250" width="640" height="250" aria-label="Zoomed sentiment trend line chart"></svg>
+          </div>
         </div>
 
         <div class="card">
@@ -1087,7 +1377,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">Words Most Linked to Negative Reviews</h2>
             <span class="card-hint">Smoothed log-odds (neg vs pos)</span>
           </div>
-          <svg id="chart-neg-kw" viewBox="0 0 640 315" width="640" height="315" aria-label="Top negative keywords chart"></svg>
+          <div class="chart-box">
+            <svg id="chart-neg-kw" viewBox="0 0 640 315" width="640" height="315" aria-label="Top negative keywords chart"></svg>
+          </div>
         </div>
 
         <div class="card">
@@ -1095,7 +1387,9 @@ dialog#svg-dialog::backdrop {
             <h2 class="card-title">Do Pricier Districts Have Fewer Complaints?</h2>
             <span class="card-hint">Hover bubble for district stats</span>
           </div>
-          <svg id="chart-q1q2" viewBox="0 0 640 295" width="640" height="295" aria-label="District median rate vs complaint share scatter plot"></svg>
+          <div class="chart-box">
+            <svg id="chart-q1q2" viewBox="0 0 640 295" width="640" height="295" aria-label="District median rate vs complaint share scatter plot"></svg>
+          </div>
         </div>
 
         <div class="card">
@@ -1127,6 +1421,7 @@ dialog#svg-dialog::backdrop {
   </section>
 
 </main>
+</div>
 
 <div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
 
@@ -1199,6 +1494,12 @@ dialog#svg-dialog::backdrop {
     panel.addEventListener('beforematch', () => selectTab(tabs[idx]));
   });
 
+  const urlTab = new URLSearchParams(window.location.search).get('tab');
+  if (urlTab) {
+    const matchTab = document.getElementById(`tab-${urlTab}`);
+    if (matchTab) selectTab(matchTab);
+  }
+
   // ── Native Dialog for 16 SVG Assets ──
   const svgDlg = document.getElementById('svg-dialog');
   document.getElementById('open-svg-btn').addEventListener('click', () => svgDlg.showModal());
@@ -1206,10 +1507,11 @@ dialog#svg-dialog::backdrop {
   svgDlg.addEventListener('click', (e) => { if (e.target === svgDlg) svgDlg.close(); });
 
   const svgList = document.getElementById('svg-list');
+  const svgBase = window.location.pathname.includes('/web/') ? '../svg/' : './svg/';
   DATA.svgFiles.forEach((fname) => {
     const a = document.createElement('a');
     a.className = 'svg-link';
-    a.href = `../svg/${fname}`;
+    a.href = `${svgBase}${fname}`;
     a.target = '_blank';
     a.rel = 'noopener';
     a.innerHTML = `<span>${fname}</span><span style="color:var(--accent-primary);">Open &rarr;</span>`;
